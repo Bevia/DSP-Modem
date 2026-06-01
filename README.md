@@ -15,6 +15,10 @@ A multi-language DSP modem implementation and validation suite covering QPSK mod
 | `tools/` | Python | Utility scripts for vector generation and cross-language comparison |
 | `docs/` | — | Architecture, roadmap, and validation strategy |
 
+## Architecture
+
+![Digital Modem Architecture](images/Digital-Modem-Architecture.png)
+
 ## Quick Start
 
 ### Python
